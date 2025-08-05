@@ -1,0 +1,11 @@
+{
+  "useURL": false,
+  "allowModifications": true,
+  "url": "",
+  "servers": {
+    "Zetta": "zettaworld.20tps.ru"
+  },
+  "DO_NOT_EDIT_prevDefaultServers": [
+    "zettaworld.20tps.ru"
+  ]
+}
